@@ -1,0 +1,6 @@
+customtkinter
+pillow
+reportlab
+python-docx
+docx2pdf
+pyinstaller
